@@ -1,4 +1,4 @@
-import { useState, useEffect, useCallback, useRef } from "react";
+import { useState, useEffect, useCallback} from "react";
 
 const BASE_URL = "https://latest.currency-api.pages.dev/v1/currencies";
 const cityImg = (q) => `https://source.unsplash.com/featured/600x400/?${encodeURIComponent(q)}`;
